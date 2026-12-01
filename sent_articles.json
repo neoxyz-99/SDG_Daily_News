@@ -260,7 +260,13 @@
     "https://connect.carbonbrief.org/t/cop31-third-and-final-draft-cover-decision/208",
     "https://connect.carbonbrief.org/t/new-slimmed-down-climate-finance-text-lands-with-most-substance-gone/192",
     "https://www.nature.com/articles/s41893-026-01945-1",
-    "https://www.nature.com/articles/s41893-026-01972-y"
+    "https://www.nature.com/articles/s41893-026-01972-y",
+    "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
+    "https://www.e3g.org/news/implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead",
+    "https://www.carbonbrief.org/analysis-climate-finance-pledges-fall-70-as-countries-meet-at-cop31",
+    "https://connect.carbonbrief.org/t/first-draft-cover-decision-lands-at-cop31/167",
+    "https://www.e3g.org/news/what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice/?utm_source=rss&utm_medium=rss&utm_campaign=what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice",
+    "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
   ],
   "recent_news_urls": [
     "https://www.theguardian.com/commentisfree/2026/jun/08/the-guardian-view-on-climate-equality-a-richer-life-and-real-public-abundance-not-just-more-stuff",
@@ -442,7 +448,9 @@
     "https://www.theguardian.com/environment/2026/nov/05/warming-uk-seas-could-fundamentally-reshape-marine-ecosystems-report",
     "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
     "https://insideclimatenews.org/news/21112026/texas-wont-enforce-plastic-discharge-ban/",
-    "https://www.theguardian.com/commentisfree/2026/nov/23/the-guardian-view-on-cop31-a-just-transition-needs-more-than-fine-words"
+    "https://www.theguardian.com/commentisfree/2026/nov/23/the-guardian-view-on-cop31-a-just-transition-needs-more-than-fine-words",
+    "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
+    "https://www.e3g.org/news/implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead"
   ],
   "research_signal_urls": [
     "https://www.climatepolicyinitiative.org/closing-the-water-finance-gap-five-lessons-from-a-decade-of-practice/",
@@ -533,7 +541,11 @@
     "https://connect.carbonbrief.org/t/cop31-third-and-final-draft-cover-decision/208",
     "https://connect.carbonbrief.org/t/new-slimmed-down-climate-finance-text-lands-with-most-substance-gone/192",
     "https://www.nature.com/articles/s41893-026-01945-1",
-    "https://www.nature.com/articles/s41893-026-01972-y"
+    "https://www.nature.com/articles/s41893-026-01972-y",
+    "https://www.carbonbrief.org/analysis-climate-finance-pledges-fall-70-as-countries-meet-at-cop31",
+    "https://connect.carbonbrief.org/t/first-draft-cover-decision-lands-at-cop31/167",
+    "https://www.e3g.org/news/what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice/?utm_source=rss&utm_medium=rss&utm_campaign=what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice",
+    "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
   ],
   "classic_reading_dois": [
     "10.1017/s0020818300018920",
@@ -573,17 +585,11 @@
     "10.1162/glep_a_00654",
     "10.1163/19426720-03202001",
     "10.1163/19426720-02701006",
-    "10.1093/isq/sqag093"
+    "10.1093/isq/sqag093",
+    "10.1162/glep.a.808",
+    "10.1162/glep.a.809"
   ],
   "classic_reading_history": [
-    {
-      "date": "2026-06-16",
-      "dois": [
-        "10.1017/s0020818300018920",
-        "10.1017/s0020818300018993",
-        "10.1016/j.worlddev.2011.07.020"
-      ]
-    },
     {
       "date": "2026-06-22",
       "dois": [
@@ -748,7 +754,14 @@
         "10.1163/19426720-02701006",
         "10.1093/isq/sqag093"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "dois": [
+        "10.1162/glep.a.808",
+        "10.1162/glep.a.809"
+      ]
     }
   ],
-  "last_updated": "2026-11-24"
+  "last_updated": "2026-12-01"
 }

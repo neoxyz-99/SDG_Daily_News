@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SDG Weekly Compass - Week of 2026-12-01</title>
+  <style>
+    body { margin: 0; background: #f3f5f2; color: #202721; font-family: Arial, "Microsoft YaHei", sans-serif; }
+    .preheader { display: none; max-height: 0; overflow: hidden; opacity: 0; }
+    main { max-width: 880px; margin: 0 auto; padding: 22px 14px 44px; }
+    header { position: relative; overflow: hidden; background: #103d2b; color: #f7fbf6; border-radius: 8px; padding: 24px 28px 28px; border-bottom: 4px solid #d7b65c; }
+    .header-row { position: relative; z-index: 2; display: table; width: 100%; }
+    .issue-date { display: table-cell; vertical-align: top; color: rgba(255,255,255,.72); font-size: 13px; font-weight: 400; }
+    .masthead { display: table-cell; vertical-align: top; text-align: right; font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: 0; }
+    .header-pattern { position: absolute; right: -34px; top: -16px; width: 260px; height: 160px; opacity: 1; }
+    .editorial-note, .weekly-thread { background: #ffffff; border-left: 4px solid #d7b65c; border-radius: 8px; padding: 18px 22px; margin: 24px 0 8px; }
+    .editorial-note h2, .weekly-thread h2 { margin: 0 0 8px; font-size: 16px; color: #123524; }
+    .editorial-note p, .weekly-thread p { margin: 0; font-size: 15px; line-height: 1.78; }
+    .section-title { margin: 30px 0 12px; font-size: 19px; color: #123524; }
+    .section-subtitle { color: #66736a; font-weight: 400; }
+    article.card { border-radius: 8px; padding: 20px 24px; margin: 0 0 16px; box-shadow: none; }
+    .recent-card { background: #f2f7fd; border: 1px solid #d5e5f6; }
+    .research-card { background: #f7f9f7; border: 1px solid #dfe6df; }
+    .compact-card { padding: 16px 20px; }
+    .card h3 { font-size: 19px; line-height: 1.35; margin: 0 0 6px; }
+    .card h3 a { color: #0b5cad; text-decoration: none; }
+    .meta { font-size: 12px; color: #888; margin: 0 0 12px; }
+    .tags { margin: 0 0 14px; }
+    .tag { display: inline-block; border-radius: 999px; padding: 4px 8px; margin: 0 6px 6px 0; font-size: 12px; background: #edf7f1; color: #1f6a43; border: 1px solid #c9e3d1; }
+    .label { margin: 16px 0 6px; font-size: 12px; color: #356046; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+    .body-text { font-size: 15px; line-height: 1.78; margin: 0; }
+    .en-text { color: #5d6b63; font-size: 14px; line-height: 1.74; margin: 8px 0 0; }
+    .agenda { background: #ffffff; border-left: 4px solid #9cc9a7; padding: 12px 14px; margin: 16px 0 0; }
+    .readings-band { background: #faf8f4; border-radius: 8px; padding: 22px 24px 2px; }
+    article.reading { background: transparent; border: 0; padding: 0; margin: 0 0 28px; box-shadow: none; }
+    .reading h3 { font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif; font-size: 19px; font-weight: 700; line-height: 1.35; margin: 0 0 7px; }
+    .reading h3 a { color: #5e4630; text-decoration: none; }
+    .reading .meta { color: #7a746c; font-size: 12px; }
+    .reading-text, .method-text, .connection-text { font-size: 15px; line-height: 1.82; margin: 8px 0 10px; color: #2f332f; }
+    .method-title, .connection-title, .research-title { margin: 16px 0 6px; font-size: 13px; color: #6f4a18; font-weight: 700; }
+    .connection-text { margin-left: 14px; color: #5d6e63; font-style: italic; }
+    .research-list { margin: 8px 0 0; padding-left: 18px; }
+    .research-list li { margin: 8px 0; line-height: 1.65; }
+    .keywords { color: #617064; font-size: 13px; }
+    .doi-link { display: inline-block; margin-top: 10px; font-size: 12px; color: #7a746c; text-decoration: none; }
+    .empty { background: #fff; border: 1px dashed #c9d3cc; border-radius: 6px; padding: 18px; color: #617064; }
+    a { color: #0b5cad; }
+    @media (max-width: 520px) {
+      main { padding: 12px 10px 28px; }
+      header { padding: 22px 18px 24px; }
+      .header-row, .issue-date, .masthead { display: block; text-align: left; }
+      .masthead { margin-top: 10px; font-size: 28px; }
+      article.card { padding: 18px; }
+      .readings-band { padding: 18px 18px 2px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preheader">COP31资金承诺下滑，说明谈判问题已转向可执行的融资与交付结构。</div>
+  <main>
+    <header>
+      <svg class="header-pattern" viewBox="0 0 260 160" aria-hidden="true">
+        <g fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1">
+          <path d="M20 20 C80 0 180 0 240 20" />
+          <path d="M20 55 C80 35 180 35 240 55" />
+          <path d="M20 90 C80 70 180 70 240 90" />
+          <path d="M20 125 C80 105 180 105 240 125" />
+          <path d="M40 8 C58 42 58 118 40 152" />
+          <path d="M90 4 C112 44 112 116 90 156" />
+          <path d="M140 2 C164 44 164 116 140 158" />
+          <path d="M190 4 C212 44 212 116 190 156" />
+          <path d="M238 8 C220 42 220 118 238 152" />
+        </g>
+      </svg>
+      <div class="header-row">
+        <div class="issue-date">2026-12-01</div>
+        <div class="masthead">SDG Weekly Compass</div>
+      </div>
+    </header>
+
+    <section class="editorial-note issue-title"><h2>COP31 finance gaps, Spain’s shift, and transition delivery tests</h2><p>COP31资金缺口、西班牙转向与转型执行考验</p></section>
+    <section class="editorial-note"><h2>本周导语 / Editorial Note</h2><p>COP31资金承诺下滑，说明谈判问题已转向可执行的融资与交付结构。</p><p class="en-text">Falling finance pledges show that COP31’s problem is now enforceable funding and delivery structures.</p></section>
+
+    <h2 class="section-title">近期要闻 <span class="section-subtitle">/ Recent News</span></h2>
+    <section><article class="card compact-card recent-card">
+  <h3>1. <a href="https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya">COP31 ends without consensus as agriculture, oceans and nature deliver only limited gains</a></h3>
+  <p class="meta" dir="auto">Original title: COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya</p>
+  <p class="meta">Carbon Brief · 2026-11-24</p>
+  <p class="body-text">COP31未能就总括性文本达成共识，农业、海洋与自然等议题也只留下有限成果。</p>
+  <p class="en-text">COP31 failed to reach consensus on an overarching text, leaving only limited gains on agriculture, oceans and nature.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>2. <a href="https://www.e3g.org/news/implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead">COP31 ends without consensus, with only limited procedural gains</a></h3>
+  <p class="meta" dir="auto">Original title: ‘Implementation COP’ ends without overall consensus as real economy action races ahead</p>
+  <p class="meta">E3G · 2026-11-22</p>
+  <p class="body-text">安塔利亚COP31未能就总体成果达成共识，只留下有限的程序性进展。</p>
+  <p class="en-text">COP31 in Antalya ended without consensus on an overall outcome, leaving only limited procedural gains.</p>
+</article></section>
+
+    <h2 class="section-title">研究动向 <span class="section-subtitle">/ Research Signals</span></h2>
+    <section><article class="card research-card">
+  <h3>1. <a href="https://www.carbonbrief.org/analysis-climate-finance-pledges-fall-70-as-countries-meet-at-cop31">COP31 finance pledges expose the gap between targets and delivery</a></h3>
+  <p class="meta" dir="auto">Original title: Analysis: Climate-finance pledges fall 70% as countries meet at COP31</p>
+  <p class="meta">Carbon Brief · 2026-11-11</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#气候金融</span><span class="tag">#国际治理与多边主义</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">Carbon Brief指出，发达国家面向发展中国家的公共气候融资承诺在2026年骤降逾七成，问题不只在于金额缩水，而在于旧承诺到期后缺乏新的多年期财政安排，导致UNFCCC下的气候融资责任难以转化为可持续、可预期的预算承诺。</p>
+  <p class="en-text">Carbon Brief argues that public climate-finance pledges for developing countries fell by more than 70% in 2026, and the problem is not only the lower headline amount but the absence of fresh multi-year budget commitments after old pledges expired, leaving UNFCCC finance obligations without a durable, predictable fiscal base.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这直接回应COP31期间各方对新增资金的争夺，也解释了为何“资金可得性”会压缩谈判空间。它把注意力从宣示性目标转向下一轮预算周期。</p>
+  <p class="en-text">This speaks directly to the scramble for new funds around COP31 and explains why finance availability has narrowed the bargaining space. It shifts attention from declaratory goals to the next budget cycle.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">这是对UNFCCC气候融资工作程序与《巴黎协定》第9条执行现实的分析性输入，并未对应某个正式提交文本。</p>
+    <p class="en-text">This is an analytical input for the UNFCCC climate-finance work programme and Paris Agreement Article 9 implementation, not a formal submission to a specific negotiating text.</p>
+  </div>
+</article>
+<article class="card research-card">
+  <h3>2. <a href="https://connect.carbonbrief.org/t/first-draft-cover-decision-lands-at-cop31/167">COP31 cover drafts show a search for process without binding consensus</a></h3>
+  <p class="meta" dir="auto">Original title: First draft cover decision lands at COP31</p>
+  <p class="meta">Carbon Brief · 2026-11-16</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#多边治理</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">Carbon Brief追踪到的COP31封面决议草案把减排、适应、科学和贸易等争议塞进一份不求共识的总括文本，反映出主席国试图用程序性框架维持会议产出，但真正缺位的是可接受的责任分配、融资路径与条文优先级。</p>
+  <p class="en-text">Carbon Brief’s COP31 cover-draft tracker shows a presidency trying to preserve output through a broad, non-consensus text that bundles mitigation, adaptation, science and trade disputes, while the real missing pieces are acceptable burden-sharing, financing pathways and textual priorities.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这解释了为何COP31会拖长并最终失去总括性共识。它也揭示了后续谈判将继续围绕文本边界和制度位置展开。</p>
+  <p class="en-text">This helps explain why COP31 dragged on and ended without an overarching consensus. It also shows that follow-up talks will continue to revolve around text boundaries and institutional placement.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">这是对COP31封面决议与相关工作方案的直接分析，属于谈判过程研究而非正式议题提交。</p>
+    <p class="en-text">This is a direct analysis of the COP31 cover decision and related work streams, not a formal agenda submission.</p>
+  </div>
+</article>
+<article class="card research-card">
+  <h3>3. <a href="https://www.e3g.org/news/what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice">South Africa’s JETP shifts from finance to institutions and sequencing</a></h3>
+  <p class="meta" dir="auto">Original title: What comes next for South Africa’s Just Energy Transition Partnership: A pro-growth, pro-justice transition for 2027–2032</p>
+  <p class="meta">E3G · 2026-11-30</p>
+  <p class="tags"><span class="tag">#能源转型</span><span class="tag">#多边治理</span><span class="tag">#绿色转型</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">E3G认为，南非公正能源转型伙伴关系（JETP）下一阶段的重点，已从继续宣布融资转向建立可协调的机构安排、政策时序和执行接口；如果缺少这些支撑，公正转型就难以同时应对电力系统、就业与地方发展之间的联动约束。</p>
+  <p class="en-text">E3G argues that the next phase of South Africa’s Just Energy Transition Partnership (JETP) is shifting from announcing more finance toward building coordinated institutions, policy sequencing and delivery interfaces; without them, a just transition will struggle to address the linked constraints of the power system, jobs and local development.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这篇文章把JETP的叙事从筹资推进到执行结构，正好对应COP31后政策讨论转向“如何落实”的时点，也提供了一个国家层面的执行检验。</p>
+  <p class="en-text">The article moves the JETP story from fundraising to execution structure, matching the post-COP31 shift toward implementation. It provides a country-level test of delivery capacity.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">这是对JETP后续设计的政策分析，未显示其属于某个正式多边谈判议程。</p>
+    <p class="en-text">This is a policy analysis of JETP follow-on design; no formal multilateral negotiating agenda placement is documented.</p>
+  </div>
+</article>
+<article class="card research-card">
+  <h3>4. <a href="https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy">Spain’s election could reset the politics of grid and nuclear policy</a></h3>
+  <p class="meta" dir="auto">Original title: Q&amp;A: What does right-wing victory in Spain mean for climate and energy?</p>
+  <p class="meta">Carbon Brief · 2026-11-30</p>
+  <p class="tags"><span class="tag">climate policy</span><span class="tag">research</span><span class="tag">#绿色转型</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">Carbon Brief通过政党纲领和专家访谈指出，西班牙大选后可能出现的右翼联合政府，或将把能源政策重心从减排与可再生能源扩张转向电网强化、数据中心接入与核电延寿，显示争夺焦点不只是装机规模，而是电力系统、选举政治与产业利益的重新排序。</p>
+  <p class="en-text">Drawing on party manifestos and expert interviews, Carbon Brief argues that a likely right-wing coalition after Spain’s election could shift energy priorities from emissions reduction and renewable expansion toward grid reinforcement, data-center connections and extending nuclear plant lifetimes, showing that the key contest is not just capacity growth but a new ordering of power-system, electoral and industrial interests.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这篇报道紧随西班牙大选，直接检验此前的减排与可再生能源扩张是否会被逆转，并把政治更替转化为电力系统优先级重排的问题。</p>
+  <p class="en-text">Published just after Spain’s election, this article tests whether earlier emissions cuts and renewable expansion will be reversed, turning political turnover into a question of power-system reprioritization.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">这与西班牙国内能源政策和欧盟气候政策空间相关，但没有显示正式提交到某个国际谈判议程。</p>
+    <p class="en-text">It is relevant to Spanish domestic energy policy and EU climate-policy space, but no formal submission to an international negotiating agenda is documented.</p>
+  </div>
+</article></section>
+
+    <section class="weekly-thread"><h2>本周议题线索 / Weekly Thread</h2><p>本周共同问题是：谈判文本、国家政策转向和伙伴关系设计，能否真的形成可执行的转型能力。西班牙与南非案例都指向同一测试：政治变化之后，制度与投资安排是否还能跟上。</p><p class="en-text">This week’s shared question is whether negotiating text, national policy shifts, and partnership design can actually produce enforceable transition capacity. Spain and South Africa both test whether institutions and investment arrangements can still hold after the politics move.</p></section>
+    
+
+    <h2 class="section-title">论文研读 <span class="section-subtitle">/ Research Reading</span></h2>
+    <section class="readings-band"><article class="reading">
+  <h3><a href="https://doi.org/10.1162/glep.a.808">Dual-Use Discourse and Middle-Power Influence: The Netherlands in Global Climate Governance</a></h3>
+  <p class="meta">Robin Flipse, Salvador Santino Regilme · 2026-11-27 · Global Environmental Politics</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#多边治理</span></p>
+  <p class="reading-text">文章提出“双重用途话语（dual-use discourse）”概念，说明荷兰这类中等强国如何把洪涝脆弱性和水治理能力转化为国际气候外交资源，同时在国内以适应、循环与韧性叙事管理联合政府、法律约束和产业压力。作者强调，中等强国影响力并非来自象征性立场，而是来自与物质能力和可信执行相绑定的脆弱信誉政治。</p>
+  <p class="en-text">The article introduces dual-use discourse to explain how the Netherlands, as a middle power, turns flood vulnerability and water-management expertise into diplomatic assets while managing coalition politics, legal constraints and sectoral pressure at home through adaptation, circularity and resilience narratives. It argues that middle-power influence rests on a fragile politics of credibility that depends on material capacity and believable implementation.</p>
+  <p class="method-title">方法论 / Methodology</p>
+  <p class="method-text">作者对2017—2025年荷兰气候外交的讲话、政策文件和议会辩论进行混合式话语分析（hybrid discourse analysis）。</p>
+  <p class="en-text">The authors use a hybrid discourse analysis of Dutch climate diplomacy across 2017–2025, drawing on speeches, policy documents and parliamentary debates.</p>
+  <p class="connection-title">今日关联 / Today's Connection</p>
+  <p class="connection-text">本期可与《Carbon Brief says Spain’s election may reset the politics of grid and nuclear policy》一并阅读，因为两者都显示国内政治与系统能力如何塑造对外气候可信度。</p>
+  <p class="en-text">Read alongside Carbon Brief’s Spain election analysis, as both show how domestic politics and system capacity shape external climate credibility.</p>
+  <p class="research-title">研究方向 / Research Directions</p>
+  <ul class="research-list"><li>中等强国如何维持可信度？ <span class="keywords">(middle powers, climate diplomacy, credibility, implementation, discourse)</span><br><span class="en-text">How do middle powers sustain climate credibility?</span></li><li>水治理如何转为外交资源？ <span class="keywords">(water governance, adaptation, diplomacy, vulnerability, resilience)</span><br><span class="en-text">How does water governance become diplomatic capital?</span></li></ul>
+  <a class="doi-link" href="https://doi.org/10.1162/glep.a.808">DOI / 原文链接</a>
+</article>
+<article class="reading">
+  <h3><a href="https://doi.org/10.1162/glep.a.809">A Break with “Business as Usual”? IMF Contradictions on Tackling Climate Change and What Are Seen (and Not Seen) as Viable Decarbonization Options</a></h3>
+  <p class="meta">Ben Clift · 2026-11-27 · Global Environmental Politics</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#多边治理</span></p>
+  <p class="reading-text">文章揭示国际货币基金组织（IMF）的气候思想同时吸收碳定价与更强公共干预，却又坚持增长和财政纪律，形成明显的气候政策三难困境（climate policy trilemma）。作者指出，这种矛盾削弱了基金在巴黎目标执行中的有效性，并在美国政治转向后被迫进入“低调化”状态。</p>
+  <p class="en-text">The article shows that the IMF combines carbon-pricing ideas with stronger public interventionism while still insisting on growth and fiscal discipline, producing a clear climate policy trilemma. It argues that this contradiction weakened the Fund’s role in Paris-aligned policy and was pushed into stealth mode after the US political turn.</p>
+  <p class="method-title">方法论 / Methodology</p>
+  <p class="method-text">摘要未明确说明方法；从描述看，文章主要是在全球经济治理与IMF气候政策思想上进行概念性和制度性分析。</p>
+  <p class="en-text">The available abstract does not specify a method; the article appears to be a conceptual and institutional analysis of IMF climate-policy ideas.</p>
+  <p class="connection-title">今日关联 / Today's Connection</p>
+  <p class="connection-text">本期可与《Carbon Brief finds climate-finance pledges have dropped by more than 70% at COP31》并读，因为两者都指出气候治理已受制于财政纪律与资金供给。</p>
+  <p class="en-text">Read alongside the Carbon Brief analysis of falling climate-finance pledges, since both show climate governance constrained by fiscal discipline and funding supply.</p>
+  <p class="research-title">研究方向 / Research Directions</p>
+  <ul class="research-list"><li>基金如何界定可行减排？ <span class="keywords">(IMF, decarbonization, fiscal discipline, carbon pricing, public intervention)</span><br><span class="en-text">How does the IMF define viable decarbonization?</span></li><li>气候三难困境如何运作？ <span class="keywords">(climate policy trilemma, global economic governance, growth, discipline, institutional change)</span><br><span class="en-text">How does the climate policy trilemma operate?</span></li></ul>
+  <a class="doi-link" href="https://doi.org/10.1162/glep.a.809">DOI / 原文链接</a>
+</article></section>
+  </main>
+</body>
+</html>
