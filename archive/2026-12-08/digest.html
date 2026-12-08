@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SDG Weekly Compass - Week of 2026-12-08</title>
+  <style>
+    body { margin: 0; background: #f3f5f2; color: #202721; font-family: Arial, "Microsoft YaHei", sans-serif; }
+    .preheader { display: none; max-height: 0; overflow: hidden; opacity: 0; }
+    main { max-width: 880px; margin: 0 auto; padding: 22px 14px 44px; }
+    header { position: relative; overflow: hidden; background: #103d2b; color: #f7fbf6; border-radius: 8px; padding: 24px 28px 28px; border-bottom: 4px solid #d7b65c; }
+    .header-row { position: relative; z-index: 2; display: table; width: 100%; }
+    .issue-date { display: table-cell; vertical-align: top; color: rgba(255,255,255,.72); font-size: 13px; font-weight: 400; }
+    .masthead { display: table-cell; vertical-align: top; text-align: right; font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: 0; }
+    .header-pattern { position: absolute; right: -34px; top: -16px; width: 260px; height: 160px; opacity: 1; }
+    .editorial-note, .weekly-thread { background: #ffffff; border-left: 4px solid #d7b65c; border-radius: 8px; padding: 18px 22px; margin: 24px 0 8px; }
+    .editorial-note h2, .weekly-thread h2 { margin: 0 0 8px; font-size: 16px; color: #123524; }
+    .editorial-note p, .weekly-thread p { margin: 0; font-size: 15px; line-height: 1.78; }
+    .section-title { margin: 30px 0 12px; font-size: 19px; color: #123524; }
+    .section-subtitle { color: #66736a; font-weight: 400; }
+    article.card { border-radius: 8px; padding: 20px 24px; margin: 0 0 16px; box-shadow: none; }
+    .recent-card { background: #f2f7fd; border: 1px solid #d5e5f6; }
+    .research-card { background: #f7f9f7; border: 1px solid #dfe6df; }
+    .compact-card { padding: 16px 20px; }
+    .card h3 { font-size: 19px; line-height: 1.35; margin: 0 0 6px; }
+    .card h3 a { color: #0b5cad; text-decoration: none; }
+    .meta { font-size: 12px; color: #888; margin: 0 0 12px; }
+    .tags { margin: 0 0 14px; }
+    .tag { display: inline-block; border-radius: 999px; padding: 4px 8px; margin: 0 6px 6px 0; font-size: 12px; background: #edf7f1; color: #1f6a43; border: 1px solid #c9e3d1; }
+    .label { margin: 16px 0 6px; font-size: 12px; color: #356046; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+    .body-text { font-size: 15px; line-height: 1.78; margin: 0; }
+    .en-text { color: #5d6b63; font-size: 14px; line-height: 1.74; margin: 8px 0 0; }
+    .agenda { background: #ffffff; border-left: 4px solid #9cc9a7; padding: 12px 14px; margin: 16px 0 0; }
+    .readings-band { background: #faf8f4; border-radius: 8px; padding: 22px 24px 2px; }
+    article.reading { background: transparent; border: 0; padding: 0; margin: 0 0 28px; box-shadow: none; }
+    .reading h3 { font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif; font-size: 19px; font-weight: 700; line-height: 1.35; margin: 0 0 7px; }
+    .reading h3 a { color: #5e4630; text-decoration: none; }
+    .reading .meta { color: #7a746c; font-size: 12px; }
+    .reading-text, .method-text, .connection-text { font-size: 15px; line-height: 1.82; margin: 8px 0 10px; color: #2f332f; }
+    .method-title, .connection-title, .research-title { margin: 16px 0 6px; font-size: 13px; color: #6f4a18; font-weight: 700; }
+    .connection-text { margin-left: 14px; color: #5d6e63; font-style: italic; }
+    .research-list { margin: 8px 0 0; padding-left: 18px; }
+    .research-list li { margin: 8px 0; line-height: 1.65; }
+    .keywords { color: #617064; font-size: 13px; }
+    .doi-link { display: inline-block; margin-top: 10px; font-size: 12px; color: #7a746c; text-decoration: none; }
+    .empty { background: #fff; border: 1px dashed #c9d3cc; border-radius: 6px; padding: 18px; color: #617064; }
+    a { color: #0b5cad; }
+    @media (max-width: 520px) {
+      main { padding: 12px 10px 28px; }
+      header { padding: 22px 18px 24px; }
+      .header-row, .issue-date, .masthead { display: block; text-align: left; }
+      .masthead { margin-top: 10px; font-size: 28px; }
+      article.card { padding: 18px; }
+      .readings-band { padding: 18px 18px 2px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preheader">COP31后的焦点转向UNFCCC流程、IPCC预算与关键矿产披露。</div>
+  <main>
+    <header>
+      <svg class="header-pattern" viewBox="0 0 260 160" aria-hidden="true">
+        <g fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1">
+          <path d="M20 20 C80 0 180 0 240 20" />
+          <path d="M20 55 C80 35 180 35 240 55" />
+          <path d="M20 90 C80 70 180 70 240 90" />
+          <path d="M20 125 C80 105 180 105 240 125" />
+          <path d="M40 8 C58 42 58 118 40 152" />
+          <path d="M90 4 C112 44 112 116 90 156" />
+          <path d="M140 2 C164 44 164 116 140 158" />
+          <path d="M190 4 C212 44 212 116 190 156" />
+          <path d="M238 8 C220 42 220 118 238 152" />
+        </g>
+      </svg>
+      <div class="header-row">
+        <div class="issue-date">2026-12-08</div>
+        <div class="masthead">SDG Weekly Compass</div>
+      </div>
+    </header>
+
+    <section class="editorial-note issue-title"><h2>COP31 reset, IPCC funding, and extractive transparency</h2><p>COP31重启、IPCC融资与采掘透明度</p></section>
+    <section class="editorial-note"><h2>本周导语 / Editorial Note</h2><p>COP31后的焦点转向UNFCCC流程、IPCC预算与关键矿产披露。</p><p class="en-text">After COP31, the focus shifts to UNFCCC process reform, IPCC funding, and mandatory disclosure in critical-mineral supply chains.</p></section>
+
+    <h2 class="section-title">近期要闻 <span class="section-subtitle">/ Recent News</span></h2>
+    <section><article class="card compact-card recent-card">
+  <h3>1. <a href="https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/">Illinois data-center regulation stalls in the veto session</a></h3>
+  <p class="meta" dir="auto">Original title: Negotiations Over Illinois Data Center Regulations Stall</p>
+  <p class="meta">Inside Climate News · 2026-12-05</p>
+  <p class="body-text">伊利诺伊州围绕超大规模数据中心环境、用水和用电影响的监管法案在否决会期搁浅，反映数字基础设施治理仍缺可通过的州级规则。</p>
+  <p class="en-text">Illinois lawmakers failed to advance a bill on hyperscale data centers, leaving environmental, water and power impacts without new state rules.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>2. <a href="https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics">New plastics treaty draft draws fire for low ambition</a></h3>
+  <p class="meta" dir="auto">Original title: New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics</p>
+  <p class="meta">The Guardian Environment · 2026-12-02</p>
+  <p class="body-text">一份面向明年塑料污染谈判的草案被批评过于低雄心，争议集中在其未覆盖大多数塑料以及对立阵营影响过强。</p>
+  <p class="en-text">A draft for next year’s plastics talks is criticized as low-ambition, especially for excluding most plastics and reflecting the preferences of powerful states.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>3. <a href="https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana">Dow toxic release exposes regulatory blind spots on drinking water</a></h3>
+  <p class="meta" dir="auto">Original title: Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River</p>
+  <p class="meta">The Guardian Environment · 2026-12-07</p>
+  <p class="body-text">调查发现，Dow工厂向空气和密西西比河排放大量有毒化学品，而监管者多年未评估其对饮用水的影响。</p>
+  <p class="en-text">An investigation says a Dow plant released a large amount of toxic chemical into air and the Mississippi River, while regulators did not assess the drinking-water fallout for years.</p>
+</article></section>
+
+    <h2 class="section-title">研究动向 <span class="section-subtitle">/ Research Signals</span></h2>
+    <section><article class="card research-card">
+  <h3>1. <a href="https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/">UNFCCC leadership seeks a more assertive operating role after COP31</a></h3>
+  <p class="meta" dir="auto">Original title: UN Climate Chief Says Global Talks Need a Reset</p>
+  <p class="meta">Inside Climate News · 2026-12-03</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#国际治理与多边主义</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">施蒂尔作为UNFCCC秘书处负责人，主张把秘书处从会务管理者推进为议程协调者与连续性维护者，重点强化排放报告、适应进展和气候融资承诺的跟踪机制，以缓解成员国谈判僵局对合作节奏的拖累。</p>
+  <p class="en-text">As UNFCCC executive secretary, Stiell argues the secretariat should move from administrator to agenda-shaper and continuity keeper, strengthening tracking of emissions reporting, adaptation progress and climate-finance pledges to reduce the drag of member-state stalemate on cooperation.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这回应的是COP31未能产生有意义新步骤后的制度反弹。若不调整秘书处的节奏、优先级与跟踪职能，年度峰会之间的合作空档会继续扩大。</p>
+  <p class="en-text">This responds to the institutional backlash after COP31 failed to deliver meaningful new steps. Without changes to the secretariat’s timing, priorities and tracking role, the gap between annual summits will keep widening.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">该主张直接指向UNFCCC进程运作方式，但并无正式谈判提案或缔约方授权文本表明秘书处已获新权限。</p>
+    <p class="en-text">The argument bears directly on how the UNFCCC process operates, but no formal negotiating submission or party mandate indicates that the secretariat has already gained new authority.</p>
+  </div>
+</article>
+<article class="card research-card">
+  <h3>2. <a href="https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next">IPCC budget compromise keeps assessment cycle alive but leaves timing unresolved</a></h3>
+  <p class="meta" dir="auto">Original title: Q&amp;A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next</p>
+  <p class="meta">Carbon Brief · 2026-12-07</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#多边治理</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">IPCC在预算与报告时间表被捆绑争执的情形下，只拿到2027年部分预算，说明科学评估机构的运转同样受政治时间表控制；若要维持AR7对2028年全球盘点的相关性，就需要更清晰的预算与排期脱钩机制。</p>
+  <p class="en-text">With budget and report timetable now tied together, the IPCC has only secured a partial 2027 budget, showing that even scientific assessment bodies are constrained by political timing; preserving AR7’s relevance for the 2028 global stocktake would require clearer decoupling of finance from scheduling.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这份Q&amp;A回应了10月僵局后的在线续会结果，也解释了为何部分资金妥协并不等于时间表问题解决。对评估周期而言，眼下只是避免中断，而不是恢复稳定。</p>
+  <p class="en-text">This Q&amp;A responds to the online follow-up after the October stalemate and explains why a partial funding compromise does not solve the timeline dispute. For the assessment cycle, the result is continuity, not stability.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">该议题属于IPCC第七次评估周期的预算与排期协调，不是UNFCCC正式议程，但它会影响2028年全球盘点所需的科学输入。</p>
+    <p class="en-text">The issue sits in the IPCC’s AR7 budget-and-timetable coordination, not on the formal UNFCCC agenda, but it will shape the scientific inputs for the 2028 global stocktake.</p>
+  </div>
+</article>
+<article class="card research-card">
+  <h3>3. <a href="https://www.nature.com/articles/s41893-026-01945-1?error=cookies_not_supported&amp;code=d674ba1d-0f7e-45ca-97a7-bd79fe291c04">Mandatory water disclosure could turn mining finance into a governance lever</a></h3>
+  <p class="meta" dir="auto">Original title: Accounting for the mining industry’s global water footprint</p>
+  <p class="meta">Nature Sustainability · 2026-11-17</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#可持续金融与ESG</span><span class="tag">#水资源治理</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">作者针对采矿业提出，企业对河流、含水层和海岸线的取水、排放与污染应实行强制披露，并把透明度嵌入关键矿产融资条件，以弥补自愿报告和碎片化监管造成的信息黑箱与外部风险外溢。</p>
+  <p class="en-text">The authors argue that mining firms should face mandatory disclosure of withdrawals, discharges and contamination in rivers, aquifers and coastlines, with transparency embedded in critical-mineral financing conditions to correct the information black box and externalized risks created by voluntary reporting and fragmented regulation.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这篇文章切中了关键矿产供应链扩张带来的水风险外溢，也正面回应金融机构和监管者要求“去风险化”的新压力。其时点恰好在资本继续流入矿业扩产、但社区信息仍不足之际。</p>
+  <p class="en-text">The article targets the water-risk spillovers of expanding critical-mineral supply chains and responds to new pressure from financiers and regulators to de-risk the sector. Its timing matches continued capital inflows into mining expansion alongside persistent information gaps for communities.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">论文并非针对某一场国际谈判，但它直接影响采矿披露标准、ESG尽调和关键矿产融资规则的政策设计。</p>
+    <p class="en-text">The paper is not tied to a specific negotiation, but it directly bears on mining disclosure standards, ESG due diligence and the design of critical-mineral finance rules.</p>
+  </div>
+</article>
+<article class="card research-card">
+  <h3>4. <a href="https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&amp;code=78b42988-a01b-4b1c-a5b0-4ccb192cc048">Mining transparency can be read through water-governance resilience</a></h3>
+  <p class="meta" dir="auto">Original title: Resilience as a governing principle in water governance</p>
+  <p class="meta">Nature Sustainability · 2026-11-17</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#可持续金融与ESG</span><span class="tag">#水资源治理</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">这篇综述性研究把韧性（resilience）从静态结果改写为治理原则，强调适应性、协调、学习与问责四个维度，说明水治理不能只靠工程方案，而要让制度在跨部门、跨尺度的不确定性下持续调整。</p>
+  <p class="en-text">This article recasts resilience as a governing principle rather than a static end state, emphasizing adaptability, coordination, learning and accountability and showing that water governance needs institutions that can keep adjusting under cross-sector and cross-scale uncertainty.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">它回应的是水风险不再只是极端事件，而是与能源、矿业和城市基础设施交织的常态压力。对本期而言，它为采矿披露与数据中心用水争议提供了治理框架。</p>
+  <p class="en-text">It responds to water risk as a standing pressure intertwined with energy, mining and urban infrastructure rather than a one-off shock. For this issue, it offers a governance frame for mining disclosure and data-center water disputes.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">该文不属于正式谈判文本，而是为水资源治理与资源部门监管提供分析框架，可用于评估矿业透明度和基础设施用水规则。</p>
+    <p class="en-text">The article is not part of a formal negotiation text, but it provides an analytical frame for water governance and resource-sector regulation, useful for assessing mining transparency and infrastructure water rules.</p>
+  </div>
+</article></section>
+
+    <section class="weekly-thread"><h2>本周议题线索 / Weekly Thread</h2><p>本期共同问题是：多边气候协商、科学评估和资源供应链，能否从“谈判不断”转向可持续运转的制度安排。IPCC的预算妥协与UNFCCC流程重置呼声，以及矿业水足迹透明化，指向同一类执行约束。</p><p class="en-text">The shared question is whether climate cooperation, scientific assessment, and resource supply chains can move from recurring bargaining to durable operating rules. The IPCC’s budget compromise, calls to reset the UNFCCC process, and mining water-footprint transparency all point to the same implementation constraint.</p></section>
+    
+
+    <h2 class="section-title">论文研读 <span class="section-subtitle">/ Research Reading</span></h2>
+    <section class="readings-band"><article class="reading">
+  <h3><a href="https://doi.org/10.1162/glep_a_00055">Financial Activism and Global Climate Change: The Rise of Investor-Driven Governance Networks</a></h3>
+  <p class="meta">Michael MacLeod, Jacob Park · 2011-05-01 · Global Environmental Politics</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#多边治理</span></p>
+  <p class="reading-text">本文考察金融行动主义与全球环境治理的交汇，提出投资者驱动的治理网络（investor-driven governance networks）已成为影响气候治理的重要跨国私营行动者，并通过金融部门塑造企业界对气候变化的理解，将环境可持续性与公司和投资者的核心战略利益绑定。</p>
+  <p class="en-text">The article examines the intersection of financial activism and global environmental governance and argues that investor-driven governance networks have become important transnational private actors in climate governance, using financial-sector influence to shape business discourse and link environmental sustainability to corporate and investor strategy.</p>
+  <p class="method-title">方法论 / Methodology</p>
+  <p class="method-text">作者以概念分析为主，并使用案例性讨论来说明投资者驱动治理网络的兴起及其在全球经济中的作用。</p>
+  <p class="en-text">The authors rely mainly on conceptual analysis and illustrative case discussion to show the rise of investor-driven governance networks and their role in the global economy.</p>
+  <p class="connection-title">今日关联 / Today's Connection</p>
+  <p class="connection-text">本期可与《Mandatory water disclosure could turn mining finance into a governance lever》对读，后者把透明度直接嵌入关键矿产融资条件。</p>
+  <p class="en-text">Read alongside “Mandatory water disclosure could turn mining finance into a governance lever,” which places transparency directly inside critical-mineral finance conditions.</p>
+  <p class="research-title">研究方向 / Research Directions</p>
+  <ul class="research-list"><li>金融网络何时能施压披露？ <span class="keywords">(investor activism, private governance, transparency, climate finance)</span><br><span class="en-text">When can financial networks compel disclosure?</span></li><li>资本条件如何改变资源监管？ <span class="keywords">(critical minerals, ESG, regulation, supply chains)</span><br><span class="en-text">How do capital conditions change resource regulation?</span></li></ul>
+  <a class="doi-link" href="https://doi.org/10.1162/glep_a_00055">DOI / 原文链接</a>
+</article>
+<article class="reading">
+  <h3><a href="https://doi.org/10.1093/isq/sqae115">The Limits of Enforcement in Global Financial Governance: Blacklisting in FATF as Rational Myth</a></h3>
+  <p class="meta">Devin Case-Ruchala, Mark Nance · 2024-08-12 · International Studies Quarterly</p>
+  <p class="tags"><span class="tag">#国际治理与多边主义</span><span class="tag">#地缘政治与治理</span></p>
+  <p class="reading-text">本文以FATF黑名单为例，发现黑名单并未与金融损害显著相关，说明全球金融治理中的强制执行效果常被高估；银行决策中的多重名单与更细颗粒信息削弱了黑名单威慑，形成一种“理性神话”（rational myth）。</p>
+  <p class="en-text">Using FATF blacklisting as a case, the article finds no significant link between listing and financial harm, suggesting that enforcement effects in global financial governance are often overstated; multiple lists and granular third-party information weaken the deterrent, creating a “rational myth.”</p>
+  <p class="method-title">方法论 / Methodology</p>
+  <p class="method-text">作者比较四种金融流动指标，并进一步考察银行决策，以检验黑名单是否真的造成金融损害。</p>
+  <p class="en-text">The authors compare four measures of financial flows and then examine bank decision-making to test whether blacklisting produces real financial harm.</p>
+  <p class="connection-title">今日关联 / Today's Connection</p>
+  <p class="connection-text">本期可与《IPCC secures a partial 2027 budget after stalemate》并读，两者都显示规则约束与实际执行之间存在落差。</p>
+  <p class="en-text">Read alongside “IPCC secures a partial 2027 budget after stalemate,” as both highlight gaps between formal rules and practical enforcement.</p>
+  <p class="research-title">研究方向 / Research Directions</p>
+  <ul class="research-list"><li>制裁威慑为何常失灵？ <span class="keywords">(enforcement, financial sanctions, deterrence, governance)</span><br><span class="en-text">Why does sanctions deterrence often fail?</span></li><li>哪类信息能替代黑名单？ <span class="keywords">(banks, third-party data, risk assessment, compliance)</span><br><span class="en-text">What information substitutes for blacklists?</span></li></ul>
+  <a class="doi-link" href="https://doi.org/10.1093/isq/sqae115">DOI / 原文链接</a>
+</article></section>
+  </main>
+</body>
+</html>

@@ -266,7 +266,14 @@
     "https://www.carbonbrief.org/analysis-climate-finance-pledges-fall-70-as-countries-meet-at-cop31",
     "https://connect.carbonbrief.org/t/first-draft-cover-decision-lands-at-cop31/167",
     "https://www.e3g.org/news/what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice/?utm_source=rss&utm_medium=rss&utm_campaign=what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice",
-    "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
+    "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+    "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+    "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+    "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+    "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
+    "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+    "https://www.nature.com/articles/s41893-026-01945-1?error=cookies_not_supported&code=d674ba1d-0f7e-45ca-97a7-bd79fe291c04",
+    "https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&code=78b42988-a01b-4b1c-a5b0-4ccb192cc048"
   ],
   "recent_news_urls": [
     "https://www.theguardian.com/commentisfree/2026/jun/08/the-guardian-view-on-climate-equality-a-richer-life-and-real-public-abundance-not-just-more-stuff",
@@ -450,7 +457,10 @@
     "https://insideclimatenews.org/news/21112026/texas-wont-enforce-plastic-discharge-ban/",
     "https://www.theguardian.com/commentisfree/2026/nov/23/the-guardian-view-on-cop31-a-just-transition-needs-more-than-fine-words",
     "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
-    "https://www.e3g.org/news/implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead"
+    "https://www.e3g.org/news/implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead",
+    "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+    "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+    "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana"
   ],
   "research_signal_urls": [
     "https://www.climatepolicyinitiative.org/closing-the-water-finance-gap-five-lessons-from-a-decade-of-practice/",
@@ -545,7 +555,11 @@
     "https://www.carbonbrief.org/analysis-climate-finance-pledges-fall-70-as-countries-meet-at-cop31",
     "https://connect.carbonbrief.org/t/first-draft-cover-decision-lands-at-cop31/167",
     "https://www.e3g.org/news/what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice/?utm_source=rss&utm_medium=rss&utm_campaign=what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice",
-    "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
+    "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+    "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
+    "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+    "https://www.nature.com/articles/s41893-026-01945-1?error=cookies_not_supported&code=d674ba1d-0f7e-45ca-97a7-bd79fe291c04",
+    "https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&code=78b42988-a01b-4b1c-a5b0-4ccb192cc048"
   ],
   "classic_reading_dois": [
     "10.1017/s0020818300018920",
@@ -587,17 +601,11 @@
     "10.1163/19426720-02701006",
     "10.1093/isq/sqag093",
     "10.1162/glep.a.808",
-    "10.1162/glep.a.809"
+    "10.1162/glep.a.809",
+    "10.1162/glep_a_00055",
+    "10.1093/isq/sqae115"
   ],
   "classic_reading_history": [
-    {
-      "date": "2026-06-22",
-      "dois": [
-        "10.1017/s0020818300018920",
-        "10.1017/s0020818300018993",
-        "10.1016/j.worlddev.2011.07.020"
-      ]
-    },
     {
       "date": "2026-06-29",
       "dois": [
@@ -761,7 +769,14 @@
         "10.1162/glep.a.808",
         "10.1162/glep.a.809"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "dois": [
+        "10.1162/glep_a_00055",
+        "10.1093/isq/sqae115"
+      ]
     }
   ],
-  "last_updated": "2026-12-01"
+  "last_updated": "2026-12-08"
 }
