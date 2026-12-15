@@ -273,7 +273,14 @@
     "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
     "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
     "https://www.nature.com/articles/s41893-026-01945-1?error=cookies_not_supported&code=d674ba1d-0f7e-45ca-97a7-bd79fe291c04",
-    "https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&code=78b42988-a01b-4b1c-a5b0-4ccb192cc048"
+    "https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&code=78b42988-a01b-4b1c-a5b0-4ccb192cc048",
+    "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+    "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+    "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
+    "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+    "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+    "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
   ],
   "recent_news_urls": [
     "https://www.theguardian.com/commentisfree/2026/jun/08/the-guardian-view-on-climate-equality-a-richer-life-and-real-public-abundance-not-just-more-stuff",
@@ -460,7 +467,13 @@
     "https://www.e3g.org/news/implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=implementation-cop-ends-without-overall-consensus-as-real-economy-action-races-ahead",
     "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
     "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
-    "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana"
+    "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+    "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+    "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+    "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
+    "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+    "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained"
   ],
   "research_signal_urls": [
     "https://www.climatepolicyinitiative.org/closing-the-water-finance-gap-five-lessons-from-a-decade-of-practice/",
@@ -559,7 +572,8 @@
     "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
     "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
     "https://www.nature.com/articles/s41893-026-01945-1?error=cookies_not_supported&code=d674ba1d-0f7e-45ca-97a7-bd79fe291c04",
-    "https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&code=78b42988-a01b-4b1c-a5b0-4ccb192cc048"
+    "https://www.nature.com/articles/s41893-026-01972-y?error=cookies_not_supported&code=78b42988-a01b-4b1c-a5b0-4ccb192cc048",
+    "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
   ],
   "classic_reading_dois": [
     "10.1017/s0020818300018920",
@@ -603,17 +617,10 @@
     "10.1162/glep.a.808",
     "10.1162/glep.a.809",
     "10.1162/glep_a_00055",
-    "10.1093/isq/sqae115"
+    "10.1093/isq/sqae115",
+    "10.1017/s0003055426101920"
   ],
   "classic_reading_history": [
-    {
-      "date": "2026-06-29",
-      "dois": [
-        "10.1017/s0020818300018920",
-        "10.1017/s0020818300018993",
-        "10.1016/j.worlddev.2011.07.020"
-      ]
-    },
     {
       "date": "2026-07-06",
       "dois": [
@@ -776,7 +783,13 @@
         "10.1162/glep_a_00055",
         "10.1093/isq/sqae115"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "dois": [
+        "10.1017/s0003055426101920"
+      ]
     }
   ],
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-15"
 }

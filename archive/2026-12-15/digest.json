@@ -1,0 +1,277 @@
+{
+  "digest_date": "2026-12-15",
+  "subject": "SDG Weekly Compass - Week of 2026-12-15",
+  "overview_zh": "预防性支出、AI基础设施排污与土地退化都在把“前端治理”推到政策中心。",
+  "items": [
+    {
+      "title_en": "UN land outlook warns of faster degradation and deeper food-system stress",
+      "source_org": "Carbon Brief",
+      "published_date": "2026-12-10",
+      "summary_zh": "联合国全球土地展望第三版表明，土地退化、荒漠化和干旱已从生态问题转为食物、收入与自然系统的复合风险，单靠技术修补不足以扭转趋势，必须把土地、气候与生物多样性治理联动起来并重塑政策优先级。",
+      "terms": [],
+      "tags": [
+        "#环境治理与气候",
+        "#粮食与土地",
+        "#生物多样性"
+      ],
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "core_argument_zh": "联合国全球土地展望第三版表明，土地退化、荒漠化和干旱已从生态问题转为食物、收入与自然系统的复合风险，单靠技术修补不足以扭转趋势，必须把土地、气候与生物多样性治理联动起来并重塑政策优先级。",
+      "core_argument_en": "The third Global Land Outlook shows land degradation, desertification, and drought have become compound risks for food, incomes, and nature; technical fixes alone will not reverse the trend, so land, climate, and biodiversity governance must be aligned and policy priorities reset.",
+      "why_now_zh": "这份报告在阿布扎比世界水会议期间发布，凸显干旱和土地退化已进入更快恶化阶段。它为本周关于预防性治理的讨论提供了硬证据。",
+      "why_now_en": "Released during the Abu Dhabi Water Conference, the report highlights that drought and land degradation are worsening faster. It supplies hard evidence for this week’s discussion of preventive governance.",
+      "agenda_position_zh": "该报告对应UNCCD的旗舰知识产品，直接服务于土地退化与干旱议题，但并未构成任何谈判文本；它更像是后续水、粮食与自然融资安排的证据基础。",
+      "agenda_position_en": "The report is the UNCCD’s flagship knowledge product and directly informs land-degradation and drought debates, but it is not itself a negotiating text; it is better read as evidence for subsequent water, food, and nature finance arrangements.",
+      "summary_en": "",
+      "why_it_matters_zh": "这份报告在阿布扎比世界水会议期间发布，凸显干旱和土地退化已进入更快恶化阶段。它为本周关于预防性治理的讨论提供了硬证据。",
+      "why_it_matters_en": "Released during the Abu Dhabi Water Conference, the report highlights that drought and land degradation are worsening faster. It supplies hard evidence for this week’s discussion of preventive governance.",
+      "sdg_links": [],
+      "deep_reads": [],
+      "title_original": "UN land report: Five key takeaways for climate, food, nature and people"
+    }
+  ],
+  "readings": [
+    {
+      "title": "The Idea of a Counter-Structure: Rethinking Collective Action against Climate Injustice",
+      "authors": "JONATHAN MASIN-PETERS",
+      "year": 2026,
+      "url": "https://doi.org/10.1017/s0003055426101920",
+      "note_zh": "这篇文章提出“反结构性集体行动”（counter-structural collective action）：抗议制造政策窗口，预示性替代方案随后填补窗口，从而把破坏性动员与前瞻性制度建构结合起来。作者以英国两个气候运动为例，说明气候正义不仅是挑战化石燃料路径依赖，也是在构建更平等的碳中和社会形式。",
+      "note_en": "This article proposes counter-structural collective action, in which disruptive protest opens windows of opportunity that prefigurative alternatives then fill, linking contention to institution-building. Using two UK climate movements, it shows that climate justice depends both on challenging fossil-fuel path dependence and on building more egalitarian carbon-free social forms.",
+      "journal": "American Political Science Review",
+      "doi": "10.1017/s0003055426101920",
+      "methodology_zh": "对英国两个气候运动进行比较案例分析，并以理论推演解释其如何重塑结构性要素。",
+      "further_reading": [],
+      "argument_zh": "",
+      "argument_en": "",
+      "method_zh": "",
+      "method_en": "Comparative case analysis of two UK climate movements, combined with theory-building on how they reconfigure structural elements.",
+      "evidence_zh": "",
+      "evidence_en": "",
+      "relevance_zh": "",
+      "relevance_en": "",
+      "today_relevance_en": "",
+      "today_connection_zh": "可与本期《Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution》一起阅读，理解抗争如何把高排放基础设施问题转化为新的制度窗口。",
+      "today_connection_en": "Read alongside \"Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution\" to see how contention can turn high-emitting infrastructure into a new institutional window.",
+      "research_directions": [
+        {
+          "question_zh": "抗争如何打开政策窗口？",
+          "keywords": [
+            "disruptive protest",
+            "policy windows",
+            "climate justice",
+            "infrastructure politics"
+          ],
+          "question_en": "How does disruptive contention open policy windows?"
+        },
+        {
+          "question_zh": "预示性替代何时能扩散？",
+          "keywords": [
+            "prefigurative politics",
+            "social movements",
+            "transition governance",
+            "collective action"
+          ],
+          "question_en": "When do prefigurative alternatives diffuse?"
+        }
+      ],
+      "tags": [
+        "#国际治理与多边主义",
+        "#地缘政治与治理"
+      ],
+      "kind": "tracked recent article",
+      "published_date": "2026-10-08",
+      "abstract_en": "This article argues that addressing the structural injustices of climate change requires rethinking collective action. Disruptive and prefigurative politics are often treated as separate collective action repertoires, but I argue that a just energy transition requires that they work in tandem. To capture this interaction, I propose the idea of “counter-structural” collective action, in which disruptive protest creates windows of opportunity that prefigurative alternatives can then fill. Through analysis of two UK climate movements, Transition Towns (TTs) and Camps for Climate Action (CCA), I show how activists reconfigure structural elements to build new, carbon-free social and political forms. The theory of counter-structural action provides a framework for assessing the empirical cases. The cases, in turn, illustrate a broader conception of collective action that better reflects the social theory grounding structural injustice. Together, the theory and cases support the dual aims of climate justice: challenging fossil-fuel path dependence and advancing egalitarianism.",
+      "discovery_score": 19.939955,
+      "related_article_urls": [
+        "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+      ]
+    }
+  ],
+  "overview_en": "Preventive spending, AI infrastructure pollution, and land degradation all push front-end governance to the center of policy.",
+  "weekly_thread_zh": "本周共同问题是，治理能否从事后补救转向前置预防：财政安排、数字基础设施和土地系统都在测试这一能力。",
+  "weekly_thread_en": "This week’s shared question is whether governance can shift from ex post repair to front-end prevention, as fiscal choices, digital infrastructure, and land systems all test that capacity.",
+  "recent_news": [
+    {
+      "title_en": "Shafik says prevention spending can save money across climate and public services",
+      "source_org": "The Guardian Environment",
+      "published_date": "2026-12-15",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+      "one_sentence_zh": "Shafik主张英国预算应把预防性支出制度化，因为无论是气候适应、卫生还是就业支持，前置投入通常都比事后补救更便宜。",
+      "one_sentence_en": "Shafik argues that governments should institutionalize prevention spending because upfront investment is usually cheaper than after-the-fact repair in climate adaptation, health, and employment support.",
+      "tags": [
+        "#环境治理与气候",
+        "#气候金融"
+      ],
+      "title_original": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik"
+    },
+    {
+      "title_en": "Texas releases draft permits for treated oilfield wastewater discharges",
+      "source_org": "Inside Climate News",
+      "published_date": "2026-12-11",
+      "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+      "one_sentence_zh": "德州监管机构发布草案许可，拟允许经处理的油田废水排入Pecos流域，并开启30天公众意见期。",
+      "one_sentence_en": "Texas regulators issued draft permits that would allow treated oilfield wastewater discharges into the Pecos River watershed and opened a 30-day public comment period.",
+      "tags": [
+        "#环境治理与气候",
+        "#水资源治理"
+      ],
+      "title_original": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers"
+    },
+    {
+      "title_en": "Climate models may understate near-term extremes in heat, flood, and drought",
+      "source_org": "Inside Climate News",
+      "published_date": "2026-12-14",
+      "url": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
+      "one_sentence_zh": "新的研究提示，未来几年危险热浪、洪水和干旱的强度与频率可能高于现有模型预期。",
+      "one_sentence_en": "New research suggests dangerous heatwaves, floods, and droughts may be more intense and frequent in the coming years than current models estimate.",
+      "tags": [
+        "#环境治理与气候"
+      ],
+      "title_original": "Why Climate Models Underestimate the Risk of Extreme Weather"
+    },
+    {
+      "title_en": "Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution",
+      "source_org": "The Guardian Environment",
+      "published_date": "2026-12-11",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "one_sentence_zh": "田纳西州一处人工智能数据中心被发现依靠天然气涡轮供电，排放的污染羽流甚至可从太空观测到。",
+      "one_sentence_en": "A Tennessee AI datacenter was found to rely on natural gas turbines whose pollution plume is detectable from space.",
+      "tags": [
+        "#环境治理与气候",
+        "#数字基础设施"
+      ],
+      "title_original": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space"
+    },
+    {
+      "title_en": "Microplastics appear in every Chesapeake Bay water sample tested",
+      "source_org": "The Guardian Environment",
+      "published_date": "2026-12-14",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "one_sentence_zh": "对切萨皮克湾的两年检测显示，所有水样中都发现了微塑料污染。",
+      "one_sentence_en": "Two years of testing found microplastic pollution in every water sample from Chesapeake Bay.",
+      "tags": [
+        "#环境治理与气候",
+        "#水资源治理"
+      ],
+      "title_original": "Testing finds microplastics in every water sample from Chesapeake Bay"
+    },
+    {
+      "title_en": "Australia’s CSIRO report is again being used to contest renewable power costs",
+      "source_org": "The Guardian Environment",
+      "published_date": "2026-12-08",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+      "one_sentence_zh": "澳大利亚围绕CSIRO电力成本报告的争议再次显示，关于可再生能源是否推高电价的解读仍被高度政治化。",
+      "one_sentence_en": "Australia’s dispute over the CSIRO electricity-cost report again shows how contested interpretations of renewable power costs remain highly politicized.",
+      "tags": [
+        "#环境治理与气候",
+        "#绿色转型",
+        "#能源转型"
+      ],
+      "title_original": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check"
+    }
+  ],
+  "research_signals": [
+    {
+      "title_en": "UN land outlook warns of faster degradation and deeper food-system stress",
+      "source_org": "Carbon Brief",
+      "published_date": "2026-12-10",
+      "summary_zh": "联合国全球土地展望第三版表明，土地退化、荒漠化和干旱已从生态问题转为食物、收入与自然系统的复合风险，单靠技术修补不足以扭转趋势，必须把土地、气候与生物多样性治理联动起来并重塑政策优先级。",
+      "terms": [],
+      "tags": [
+        "#环境治理与气候",
+        "#粮食与土地",
+        "#生物多样性"
+      ],
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "core_argument_zh": "联合国全球土地展望第三版表明，土地退化、荒漠化和干旱已从生态问题转为食物、收入与自然系统的复合风险，单靠技术修补不足以扭转趋势，必须把土地、气候与生物多样性治理联动起来并重塑政策优先级。",
+      "core_argument_en": "The third Global Land Outlook shows land degradation, desertification, and drought have become compound risks for food, incomes, and nature; technical fixes alone will not reverse the trend, so land, climate, and biodiversity governance must be aligned and policy priorities reset.",
+      "why_now_zh": "这份报告在阿布扎比世界水会议期间发布，凸显干旱和土地退化已进入更快恶化阶段。它为本周关于预防性治理的讨论提供了硬证据。",
+      "why_now_en": "Released during the Abu Dhabi Water Conference, the report highlights that drought and land degradation are worsening faster. It supplies hard evidence for this week’s discussion of preventive governance.",
+      "agenda_position_zh": "该报告对应UNCCD的旗舰知识产品，直接服务于土地退化与干旱议题，但并未构成任何谈判文本；它更像是后续水、粮食与自然融资安排的证据基础。",
+      "agenda_position_en": "The report is the UNCCD’s flagship knowledge product and directly informs land-degradation and drought debates, but it is not itself a negotiating text; it is better read as evidence for subsequent water, food, and nature finance arrangements.",
+      "summary_en": "",
+      "why_it_matters_zh": "这份报告在阿布扎比世界水会议期间发布，凸显干旱和土地退化已进入更快恶化阶段。它为本周关于预防性治理的讨论提供了硬证据。",
+      "why_it_matters_en": "Released during the Abu Dhabi Water Conference, the report highlights that drought and land degradation are worsening faster. It supplies hard evidence for this week’s discussion of preventive governance.",
+      "sdg_links": [],
+      "deep_reads": [],
+      "title_original": "UN land report: Five key takeaways for climate, food, nature and people"
+    }
+  ],
+  "classic_readings": [
+    {
+      "title": "The Idea of a Counter-Structure: Rethinking Collective Action against Climate Injustice",
+      "authors": "JONATHAN MASIN-PETERS",
+      "year": 2026,
+      "url": "https://doi.org/10.1017/s0003055426101920",
+      "note_zh": "这篇文章提出“反结构性集体行动”（counter-structural collective action）：抗议制造政策窗口，预示性替代方案随后填补窗口，从而把破坏性动员与前瞻性制度建构结合起来。作者以英国两个气候运动为例，说明气候正义不仅是挑战化石燃料路径依赖，也是在构建更平等的碳中和社会形式。",
+      "note_en": "This article proposes counter-structural collective action, in which disruptive protest opens windows of opportunity that prefigurative alternatives then fill, linking contention to institution-building. Using two UK climate movements, it shows that climate justice depends both on challenging fossil-fuel path dependence and on building more egalitarian carbon-free social forms.",
+      "journal": "American Political Science Review",
+      "doi": "10.1017/s0003055426101920",
+      "methodology_zh": "对英国两个气候运动进行比较案例分析，并以理论推演解释其如何重塑结构性要素。",
+      "further_reading": [],
+      "argument_zh": "",
+      "argument_en": "",
+      "method_zh": "",
+      "method_en": "Comparative case analysis of two UK climate movements, combined with theory-building on how they reconfigure structural elements.",
+      "evidence_zh": "",
+      "evidence_en": "",
+      "relevance_zh": "",
+      "relevance_en": "",
+      "today_relevance_en": "",
+      "today_connection_zh": "可与本期《Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution》一起阅读，理解抗争如何把高排放基础设施问题转化为新的制度窗口。",
+      "today_connection_en": "Read alongside \"Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution\" to see how contention can turn high-emitting infrastructure into a new institutional window.",
+      "research_directions": [
+        {
+          "question_zh": "抗争如何打开政策窗口？",
+          "keywords": [
+            "disruptive protest",
+            "policy windows",
+            "climate justice",
+            "infrastructure politics"
+          ],
+          "question_en": "How does disruptive contention open policy windows?"
+        },
+        {
+          "question_zh": "预示性替代何时能扩散？",
+          "keywords": [
+            "prefigurative politics",
+            "social movements",
+            "transition governance",
+            "collective action"
+          ],
+          "question_en": "When do prefigurative alternatives diffuse?"
+        }
+      ],
+      "tags": [
+        "#国际治理与多边主义",
+        "#地缘政治与治理"
+      ],
+      "kind": "tracked recent article",
+      "published_date": "2026-10-08",
+      "abstract_en": "This article argues that addressing the structural injustices of climate change requires rethinking collective action. Disruptive and prefigurative politics are often treated as separate collective action repertoires, but I argue that a just energy transition requires that they work in tandem. To capture this interaction, I propose the idea of “counter-structural” collective action, in which disruptive protest creates windows of opportunity that prefigurative alternatives can then fill. Through analysis of two UK climate movements, Transition Towns (TTs) and Camps for Climate Action (CCA), I show how activists reconfigure structural elements to build new, carbon-free social and political forms. The theory of counter-structural action provides a framework for assessing the empirical cases. The cases, in turn, illustrate a broader conception of collective action that better reflects the social theory grounding structural injustice. Together, the theory and cases support the dual aims of climate justice: challenging fossil-fuel path dependence and advancing egalitarianism.",
+      "discovery_score": 19.939955,
+      "related_article_urls": [
+        "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+      ]
+    }
+  ],
+  "issue_title_en": "Climate models and land outlook warn of worsening near-term risks",
+  "issue_title_zh": "气候模型与土地展望警告近期风险加剧",
+  "title_support": [
+    {
+      "url": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
+      "angle_en": "Supports the phrase 'Climate models' and 'near-term risks' through discussion of underestimated extremes."
+    },
+    {
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "angle_en": "Supports the phrase 'land outlook' and 'worsening' with evidence of faster degradation and deeper stress."
+    }
+  ],
+  "upcoming_events": [],
+  "generation_mode": "ai",
+  "editorial_context_urls": [
+    "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+    "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
+  ]
+}

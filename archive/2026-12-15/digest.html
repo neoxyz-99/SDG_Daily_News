@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SDG Weekly Compass - Week of 2026-12-15</title>
+  <style>
+    body { margin: 0; background: #f3f5f2; color: #202721; font-family: Arial, "Microsoft YaHei", sans-serif; }
+    .preheader { display: none; max-height: 0; overflow: hidden; opacity: 0; }
+    main { max-width: 880px; margin: 0 auto; padding: 22px 14px 44px; }
+    header { position: relative; overflow: hidden; background: #103d2b; color: #f7fbf6; border-radius: 8px; padding: 24px 28px 28px; border-bottom: 4px solid #d7b65c; }
+    .header-row { position: relative; z-index: 2; display: table; width: 100%; }
+    .issue-date { display: table-cell; vertical-align: top; color: rgba(255,255,255,.72); font-size: 13px; font-weight: 400; }
+    .masthead { display: table-cell; vertical-align: top; text-align: right; font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: 0; }
+    .header-pattern { position: absolute; right: -34px; top: -16px; width: 260px; height: 160px; opacity: 1; }
+    .editorial-note, .weekly-thread { background: #ffffff; border-left: 4px solid #d7b65c; border-radius: 8px; padding: 18px 22px; margin: 24px 0 8px; }
+    .editorial-note h2, .weekly-thread h2 { margin: 0 0 8px; font-size: 16px; color: #123524; }
+    .editorial-note p, .weekly-thread p { margin: 0; font-size: 15px; line-height: 1.78; }
+    .section-title { margin: 30px 0 12px; font-size: 19px; color: #123524; }
+    .section-subtitle { color: #66736a; font-weight: 400; }
+    article.card { border-radius: 8px; padding: 20px 24px; margin: 0 0 16px; box-shadow: none; }
+    .recent-card { background: #f2f7fd; border: 1px solid #d5e5f6; }
+    .research-card { background: #f7f9f7; border: 1px solid #dfe6df; }
+    .compact-card { padding: 16px 20px; }
+    .card h3 { font-size: 19px; line-height: 1.35; margin: 0 0 6px; }
+    .card h3 a { color: #0b5cad; text-decoration: none; }
+    .meta { font-size: 12px; color: #888; margin: 0 0 12px; }
+    .tags { margin: 0 0 14px; }
+    .tag { display: inline-block; border-radius: 999px; padding: 4px 8px; margin: 0 6px 6px 0; font-size: 12px; background: #edf7f1; color: #1f6a43; border: 1px solid #c9e3d1; }
+    .label { margin: 16px 0 6px; font-size: 12px; color: #356046; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+    .body-text { font-size: 15px; line-height: 1.78; margin: 0; }
+    .en-text { color: #5d6b63; font-size: 14px; line-height: 1.74; margin: 8px 0 0; }
+    .agenda { background: #ffffff; border-left: 4px solid #9cc9a7; padding: 12px 14px; margin: 16px 0 0; }
+    .readings-band { background: #faf8f4; border-radius: 8px; padding: 22px 24px 2px; }
+    article.reading { background: transparent; border: 0; padding: 0; margin: 0 0 28px; box-shadow: none; }
+    .reading h3 { font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif; font-size: 19px; font-weight: 700; line-height: 1.35; margin: 0 0 7px; }
+    .reading h3 a { color: #5e4630; text-decoration: none; }
+    .reading .meta { color: #7a746c; font-size: 12px; }
+    .reading-text, .method-text, .connection-text { font-size: 15px; line-height: 1.82; margin: 8px 0 10px; color: #2f332f; }
+    .method-title, .connection-title, .research-title { margin: 16px 0 6px; font-size: 13px; color: #6f4a18; font-weight: 700; }
+    .connection-text { margin-left: 14px; color: #5d6e63; font-style: italic; }
+    .research-list { margin: 8px 0 0; padding-left: 18px; }
+    .research-list li { margin: 8px 0; line-height: 1.65; }
+    .keywords { color: #617064; font-size: 13px; }
+    .doi-link { display: inline-block; margin-top: 10px; font-size: 12px; color: #7a746c; text-decoration: none; }
+    .empty { background: #fff; border: 1px dashed #c9d3cc; border-radius: 6px; padding: 18px; color: #617064; }
+    a { color: #0b5cad; }
+    @media (max-width: 520px) {
+      main { padding: 12px 10px 28px; }
+      header { padding: 22px 18px 24px; }
+      .header-row, .issue-date, .masthead { display: block; text-align: left; }
+      .masthead { margin-top: 10px; font-size: 28px; }
+      article.card { padding: 18px; }
+      .readings-band { padding: 18px 18px 2px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preheader">预防性支出、AI基础设施排污与土地退化都在把“前端治理”推到政策中心。</div>
+  <main>
+    <header>
+      <svg class="header-pattern" viewBox="0 0 260 160" aria-hidden="true">
+        <g fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1">
+          <path d="M20 20 C80 0 180 0 240 20" />
+          <path d="M20 55 C80 35 180 35 240 55" />
+          <path d="M20 90 C80 70 180 70 240 90" />
+          <path d="M20 125 C80 105 180 105 240 125" />
+          <path d="M40 8 C58 42 58 118 40 152" />
+          <path d="M90 4 C112 44 112 116 90 156" />
+          <path d="M140 2 C164 44 164 116 140 158" />
+          <path d="M190 4 C212 44 212 116 190 156" />
+          <path d="M238 8 C220 42 220 118 238 152" />
+        </g>
+      </svg>
+      <div class="header-row">
+        <div class="issue-date">2026-12-15</div>
+        <div class="masthead">SDG Weekly Compass</div>
+      </div>
+    </header>
+
+    <section class="editorial-note issue-title"><h2>Climate models and land outlook warn of worsening near-term risks</h2><p>气候模型与土地展望警告近期风险加剧</p></section>
+    <section class="editorial-note"><h2>本周导语 / Editorial Note</h2><p>预防性支出、AI基础设施排污与土地退化都在把“前端治理”推到政策中心。</p><p class="en-text">Preventive spending, AI infrastructure pollution, and land degradation all push front-end governance to the center of policy.</p></section>
+
+    <h2 class="section-title">近期要闻 <span class="section-subtitle">/ Recent News</span></h2>
+    <section><article class="card compact-card recent-card">
+  <h3>1. <a href="https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health">Shafik says prevention spending can save money across climate and public services</a></h3>
+  <p class="meta" dir="auto">Original title: In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik</p>
+  <p class="meta">The Guardian Environment · 2026-12-15</p>
+  <p class="body-text">Shafik主张英国预算应把预防性支出制度化，因为无论是气候适应、卫生还是就业支持，前置投入通常都比事后补救更便宜。</p>
+  <p class="en-text">Shafik argues that governments should institutionalize prevention spending because upfront investment is usually cheaper than after-the-fact repair in climate adaptation, health, and employment support.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>2. <a href="https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/">Texas releases draft permits for treated oilfield wastewater discharges</a></h3>
+  <p class="meta" dir="auto">Original title: Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers</p>
+  <p class="meta">Inside Climate News · 2026-12-11</p>
+  <p class="body-text">德州监管机构发布草案许可，拟允许经处理的油田废水排入Pecos流域，并开启30天公众意见期。</p>
+  <p class="en-text">Texas regulators issued draft permits that would allow treated oilfield wastewater discharges into the Pecos River watershed and opened a 30-day public comment period.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>3. <a href="https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/">Climate models may understate near-term extremes in heat, flood, and drought</a></h3>
+  <p class="meta" dir="auto">Original title: Why Climate Models Underestimate the Risk of Extreme Weather</p>
+  <p class="meta">Inside Climate News · 2026-12-14</p>
+  <p class="body-text">新的研究提示，未来几年危险热浪、洪水和干旱的强度与频率可能高于现有模型预期。</p>
+  <p class="en-text">New research suggests dangerous heatwaves, floods, and droughts may be more intense and frequent in the coming years than current models estimate.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>4. <a href="https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution">Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution</a></h3>
+  <p class="meta" dir="auto">Original title: Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space</p>
+  <p class="meta">The Guardian Environment · 2026-12-11</p>
+  <p class="body-text">田纳西州一处人工智能数据中心被发现依靠天然气涡轮供电，排放的污染羽流甚至可从太空观测到。</p>
+  <p class="en-text">A Tennessee AI datacenter was found to rely on natural gas turbines whose pollution plume is detectable from space.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>5. <a href="https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay">Microplastics appear in every Chesapeake Bay water sample tested</a></h3>
+  <p class="meta" dir="auto">Original title: Testing finds microplastics in every water sample from Chesapeake Bay</p>
+  <p class="meta">The Guardian Environment · 2026-12-14</p>
+  <p class="body-text">对切萨皮克湾的两年检测显示，所有水样中都发现了微塑料污染。</p>
+  <p class="en-text">Two years of testing found microplastic pollution in every water sample from Chesapeake Bay.</p>
+</article>
+<article class="card compact-card recent-card">
+  <h3>6. <a href="https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained">Australia’s CSIRO report is again being used to contest renewable power costs</a></h3>
+  <p class="meta" dir="auto">Original title: A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check</p>
+  <p class="meta">The Guardian Environment · 2026-12-08</p>
+  <p class="body-text">澳大利亚围绕CSIRO电力成本报告的争议再次显示，关于可再生能源是否推高电价的解读仍被高度政治化。</p>
+  <p class="en-text">Australia’s dispute over the CSIRO electricity-cost report again shows how contested interpretations of renewable power costs remain highly politicized.</p>
+</article></section>
+
+    <h2 class="section-title">研究动向 <span class="section-subtitle">/ Research Signals</span></h2>
+    <section><article class="card research-card">
+  <h3>1. <a href="https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people">UN land outlook warns of faster degradation and deeper food-system stress</a></h3>
+  <p class="meta" dir="auto">Original title: UN land report: Five key takeaways for climate, food, nature and people</p>
+  <p class="meta">Carbon Brief · 2026-12-10</p>
+  <p class="tags"><span class="tag">#环境治理与气候</span><span class="tag">#粮食与土地</span><span class="tag">#生物多样性</span></p>
+  <p class="label">核心论点 / Core Argument</p>
+  <p class="body-text">联合国全球土地展望第三版表明，土地退化、荒漠化和干旱已从生态问题转为食物、收入与自然系统的复合风险，单靠技术修补不足以扭转趋势，必须把土地、气候与生物多样性治理联动起来并重塑政策优先级。</p>
+  <p class="en-text">The third Global Land Outlook shows land degradation, desertification, and drought have become compound risks for food, incomes, and nature; technical fixes alone will not reverse the trend, so land, climate, and biodiversity governance must be aligned and policy priorities reset.</p>
+  <p class="label">为什么此刻重要 / Why Now</p>
+  <p class="body-text">这份报告在阿布扎比世界水会议期间发布，凸显干旱和土地退化已进入更快恶化阶段。它为本周关于预防性治理的讨论提供了硬证据。</p>
+  <p class="en-text">Released during the Abu Dhabi Water Conference, the report highlights that drought and land degradation are worsening faster. It supplies hard evidence for this week’s discussion of preventive governance.</p>
+  <div class="agenda">
+    <p class="label">议程位置 / Agenda Position</p>
+    <p class="body-text">该报告对应UNCCD的旗舰知识产品，直接服务于土地退化与干旱议题，但并未构成任何谈判文本；它更像是后续水、粮食与自然融资安排的证据基础。</p>
+    <p class="en-text">The report is the UNCCD’s flagship knowledge product and directly informs land-degradation and drought debates, but it is not itself a negotiating text; it is better read as evidence for subsequent water, food, and nature finance arrangements.</p>
+  </div>
+</article></section>
+
+    <section class="weekly-thread"><h2>本周议题线索 / Weekly Thread</h2><p>本周共同问题是，治理能否从事后补救转向前置预防：财政安排、数字基础设施和土地系统都在测试这一能力。</p><p class="en-text">This week’s shared question is whether governance can shift from ex post repair to front-end prevention, as fiscal choices, digital infrastructure, and land systems all test that capacity.</p></section>
+    
+
+    <h2 class="section-title">论文研读 <span class="section-subtitle">/ Research Reading</span></h2>
+    <section class="readings-band"><article class="reading">
+  <h3><a href="https://doi.org/10.1017/s0003055426101920">The Idea of a Counter-Structure: Rethinking Collective Action against Climate Injustice</a></h3>
+  <p class="meta">JONATHAN MASIN-PETERS · 2026-10-08 · American Political Science Review</p>
+  <p class="tags"><span class="tag">#国际治理与多边主义</span><span class="tag">#地缘政治与治理</span></p>
+  <p class="reading-text">这篇文章提出“反结构性集体行动”（counter-structural collective action）：抗议制造政策窗口，预示性替代方案随后填补窗口，从而把破坏性动员与前瞻性制度建构结合起来。作者以英国两个气候运动为例，说明气候正义不仅是挑战化石燃料路径依赖，也是在构建更平等的碳中和社会形式。</p>
+  <p class="en-text">This article proposes counter-structural collective action, in which disruptive protest opens windows of opportunity that prefigurative alternatives then fill, linking contention to institution-building. Using two UK climate movements, it shows that climate justice depends both on challenging fossil-fuel path dependence and on building more egalitarian carbon-free social forms.</p>
+  <p class="method-title">方法论 / Methodology</p>
+  <p class="method-text">对英国两个气候运动进行比较案例分析，并以理论推演解释其如何重塑结构性要素。</p>
+  <p class="en-text">Comparative case analysis of two UK climate movements, combined with theory-building on how they reconfigure structural elements.</p>
+  <p class="connection-title">今日关联 / Today's Connection</p>
+  <p class="connection-text">可与本期《Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution》一起阅读，理解抗争如何把高排放基础设施问题转化为新的制度窗口。</p>
+  <p class="en-text">Read alongside &quot;Musk-linked Tennessee datacenter uses gas turbines that emit visible air pollution&quot; to see how contention can turn high-emitting infrastructure into a new institutional window.</p>
+  <p class="research-title">研究方向 / Research Directions</p>
+  <ul class="research-list"><li>抗争如何打开政策窗口？ <span class="keywords">(disruptive protest, policy windows, climate justice, infrastructure politics)</span><br><span class="en-text">How does disruptive contention open policy windows?</span></li><li>预示性替代何时能扩散？ <span class="keywords">(prefigurative politics, social movements, transition governance, collective action)</span><br><span class="en-text">When do prefigurative alternatives diffuse?</span></li></ul>
+  <a class="doi-link" href="https://doi.org/10.1017/s0003055426101920">DOI / 原文链接</a>
+</article></section>
+  </main>
+</body>
+</html>
